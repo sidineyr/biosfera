@@ -1,5 +1,7 @@
 # Biosfera Aberta
 
+**Produto educacional.** Para relacionar estrutura e função, escolha um organismo, observe uma característica e proponha uma explicação. Volte às referências para identificar o que ainda precisa investigar.
+
 **Uma viagem visual pela vida.**
 
 Experiência educacional gratuita e multilíngue para aprender Biologia por observação, exploração e descoberta. O visitante acompanha a germinação de uma semente, entra em uma célula, explora relações ecológicas e viaja por um modelo anatômico tridimensional.
